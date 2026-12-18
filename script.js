@@ -29,20 +29,6 @@ const PRODUCTS = [
 },
 
 {
-    id: "faca-item13",
-    name: "Faca Fileteira Em Aço Carbono 8 Polegadas, Cabo Em Madeira, Acompanha Bainha",
-    description: "",
-    category: "Fileteiras",
-    price_cents: 13990,
-    compare_at_cents: null,
-    images: ["img/item13-1.jpeg", "img/item13-2.jpeg", "img/item13-3.jpeg", "img/item13-4.jpeg"],
-    stock: 1,
-    featured: false,
-    active: true,
-    sort_order: 5,
-},
-
-{
     id: "faca-item14",
     name: "Faca Em Inox 8 Polegadas, Cabo Em Madeira, Acompanha Bainha",
     description: "",
@@ -96,20 +82,6 @@ const PRODUCTS = [
     featured: false,
     active: true,
     sort_order: 9,
-},
-
-{
-    id: "faca-item22",
-    name: "Faca Em Aço Carbono 8 Polegadas, Cabo De Chifre, Acompanha Bainha",
-    description: "",
-    category: "Facas",
-    price_cents: 11990,
-    compare_at_cents: null,
-    images: ["img/item22-1.jpeg", "img/item22-2.jpeg", "img/item22-3.jpeg", "img/item22-4.jpeg"],
-    stock: 1,
-    featured: false,
-    active: true,
-    sort_order: 10,
 },
 
 {
