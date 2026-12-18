@@ -1,7 +1,7 @@
 const PRODUCTS = [
  
     {
-        id: "faca-item08",
+        id: "faca-item18",
         name: "Faca Em Inox 10 Polegadas, Cabo Em Resina, Acompanha Bainha",
         description: "",
         category: "Facas",
@@ -9,39 +9,27 @@ const PRODUCTS = [
         compare_at_cents: null,
         images: ["img/item18-1.jpeg", "img/item18-2.jpeg", "img/item18-3.jpeg", "img/item18-4.jpeg", "img/item18-5.jpeg"],
         stock: 1,
-        featured: false,
+        featured: true,
         active: true,
         sort_order: 26,
     },
     
     {
-        id: "tabua-carne-grande",
-
+        id: "faca-item07",
         name: "Faca em inox 10 polegadas, cabo em madeira, Acompanha Bainha",
-
-        description:
-            "",
-
+        description: "",
         category: "Facas",
-
         price_cents: 15990,
-
         compare_at_cents: null,
-
         images: ["img/item07-1.jpeg", "img/item07-2.jpeg", "img/item07-3.jpeg", "img/item07-4.jpeg"],
-
         stock: 10,
-
         featured: true,
-
         active: true,
-
         sort_order: 7,
     },
 
-
-       {
-        id: "faca-item09",
+    {
+        id: "faca-item06",
         name: "Faca em inox 8 polegadas, cabo em madeira, Acompanha Bainha",
         description: "",
         category: "Facas",
