@@ -11,7 +11,7 @@ const PRODUCTS = [
     stock: 10,
     featured: false,
     active: true,
-    sort_order: 2,
+    sort_order: 16,
 },
 
 {
@@ -165,7 +165,7 @@ const PRODUCTS = [
     stock: 1,
     featured: true,
     active: true,
-    sort_order: 16,
+    sort_order: 2,
 },
 
 {
@@ -179,7 +179,7 @@ const PRODUCTS = [
     stock: 1,
     featured: true,
     active: true,
-    sort_order: 17,
+    sort_order: 5,
 },
 
  {
