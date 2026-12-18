@@ -191,7 +191,7 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono1.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 14,
 },
@@ -205,7 +205,7 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono2.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 15,
 },
@@ -219,7 +219,7 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono3.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 16,
 },
@@ -233,7 +233,7 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono4.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 17,
 },
@@ -247,7 +247,7 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono5.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 18,
 },
@@ -261,11 +261,94 @@ const PRODUCTS = [
     compare_at_cents: null,
     images: ["img/FacaCarbono6.jpeg"],
     stock: 1,
-    featured: false,
+    featured: true,
     active: true,
     sort_order: 19,
 },
 
+ {
+    id: "GarraInter",
+    name: "Garra de Urso",
+    description: "",
+    category: "Facas",
+    price_cents: 6990,
+    compare_at_cents: null,
+    images: ["img/GarraInter.jpeg"],
+    stock: 1,
+    featured: false,
+    active: true,
+    sort_order: 20,
+},
+
+ {
+    id: "GarraGremio",
+    name: "Garra de Urso",
+    description: "",
+    category: "Facas",
+    price_cents: 6990,
+    compare_at_cents: null,
+    images: ["img/GarraGremio.jpeg"],
+    stock: 1,
+    featured: false,
+    active: true,
+    sort_order: 21,
+},
+
+  {
+    id: "GarraChurras",
+    name: "Garra de Urso",
+    description: "",
+    category: "Facas",
+    price_cents: 6990,
+    compare_at_cents: null,
+    images: ["img/GarraChurras.jpeg"],
+    stock: 1,
+    featured: false,
+    active: true,
+    sort_order: 22,
+},
+
+ {
+    id: "FacaMadeira",
+    name: "Faca em inox 8 polegadas, cabo em madeira, Acompanha Bainha",
+    description: "",
+    category: "Facas",
+    price_cents: 14990,
+    compare_at_cents: null,
+    images: ["img/FacaCaboMadeira.jpeg"],
+    stock: 1,
+    featured: false,
+    active: true,
+    sort_order: 23,
+},
+
+ {
+    id: "FacaResina",
+    name: "Faca Em Inox 8 Polegadas, Cabo Em Resina, Acompanha Bainha",
+    description: "",
+    category: "Facas",
+    price_cents: 17990,
+    compare_at_cents: null,
+    images: ["img/FacaCaboResina.jpeg"],
+    stock: 1,
+    featured: true,
+    active: true,
+    sort_order: 24,
+},
+
+  {
+    id: "Canivete",
+    name: "Canivete",
+    description: "",
+    category: "Facas",
+    price_cents: 4990,
+    compare_at_cents: null,
+    images: ["img/Canivete.jpeg"],
+    stock: 1,
+    featured: true,
+    active: true,
+    sort_order: 25,
+},
 
 ];
 
@@ -1116,7 +1199,7 @@ function productCardHTML(product) {
 
                 `
                 <span class="badge">
-                    Destaque
+                    Mais Vendido
                 </span>
                 `
 
