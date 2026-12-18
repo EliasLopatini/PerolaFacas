@@ -11,35 +11,7 @@ const PRODUCTS = [
     stock: 10,
     featured: false,
     active: true,
-    sort_order: 1,
-},
-
-{
-    id: "faca-item18",
-    name: "Faca Em Inox 10 Polegadas, Cabo Em Resina, Acompanha Bainha",
-    description: "",
-    category: "Facas",
-    price_cents: 22990,
-    compare_at_cents: null,
-    images: ["img/item18-1.jpeg", "img/item18-2.jpeg", "img/item18-3.jpeg", "img/item18-4.jpeg", "img/item18-5.jpeg"],
-    stock: 1,
-    featured: false,
-    active: true,
     sort_order: 2,
-},
-
-{
-    id: "faca-item12",
-    name: "Faca Picanheira De Inox 10 Polegadas, Cabo Misto Madeira/Resina, Acompanha Bainha",
-    description: "",
-    category: "Facas",
-    price_cents: 24990,
-    compare_at_cents: null,
-    images: ["img/item12-1.jpeg", "img/item12-2.jpeg", "img/item12-3.jpeg", "img/item12-4.jpeg", "img/item12-5.jpeg"],
-    stock: 1,
-    featured: false,
-    active: true,
-    sort_order: 3,
 },
 
 {
@@ -277,7 +249,7 @@ const PRODUCTS = [
     stock: 1,
     featured: false,
     active: true,
-    sort_order: 20,
+    sort_order: 3,
 },
 
  {
@@ -333,7 +305,7 @@ const PRODUCTS = [
     stock: 1,
     featured: false,
     active: true,
-    sort_order: 24,
+    sort_order: 1,
 },
 
   {
